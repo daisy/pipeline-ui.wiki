@@ -37,8 +37,8 @@ Note that this process has not been investigated yet by the development team, as
 
 #### Building a release
 
-To build the windows version of the application, you will need a copy of the DAISY Pipeline 2 build with 
-* webservice capabilites enableb 
+To build the windows version of the application, you will need a copy of the DAISY Pipeline 2 with 
+* webservice capabilites enabled 
 * embedded windows-compatible java runtime environment.
 
 Please check the [pipeline assembly](https://github.com/daisy/pipeline-assembly) to build this copy.
@@ -47,9 +47,9 @@ Put the DAISY pipeline 2 folder (the `daisy-pipeline` folder of your copy) in th
 
 The command should produce:
 * An installer executable (ending by `Setup <version>.exe`)
-* A portable version of the app as an executable,
+* A portable version of the app provided as an executable,
 * A zipped version of the application,
-* An `win-unpacked` folder with the release version of the application folder.
+* An `win-unpacked` folder with the release version of the application.
 
 # Structure & concepts
 
