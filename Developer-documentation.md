@@ -55,7 +55,7 @@ The Pipeline engine is instructed to use an APPDATA directory for its data direc
 * Some scripts require support for inputs and options with multiple values (sorted and unsorted).
 
 
-## Behind the scenes 
+## Behind the scenes ideas
 
 * Introduce Redux
   * Web service calls are currently part of the renderer code (see `MainView`) but could move to the main process instead 
