@@ -33,7 +33,7 @@ APPLE_ID_TEAM=********
 
 TBD
 
-# Project structure
+# Structure & concepts
 
 This project was created from [this electron template](https://github.com/daltonmenezes/electron-app).
 
