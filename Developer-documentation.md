@@ -43,22 +43,25 @@ There is one main window, consisting of a tabbed job management interface, and o
 
 The Pipeline engine is instructed to use an APPDATA directory for its data directory, and then the job results are copied by the Pipeline UI to a directory that the user sets in Settings.
 
-# Other notes
+# Ideas for future versions
 
-## UX ideas
+## UX
 
 * Users should be able to drag and drop files to filter suggested scripts.
 * Users should have a fast way to edit and re-run a recent job.
 * After a user starts filling out a new job form, if they close the tab, they should get a warning.
 
 * If a user has entered an invalid form value, including pointing to the wrong file type, they should get a validation warning.
-* Some scripts require support for inputs and options with multiple values (sorted and unsorted).
+* Some scripts require support for inputs and options with multiple values (sorted and unsorted). Currently only single values are supported.
 
 
-## Behind the scenes ideas
+## Refactoring
 
 * Introduce Redux
   * Web service calls are currently part of the renderer code (see `MainView`) but could move to the main process instead 
+
+## Testing
+
 * Basic testing framework via [selenium](https://www.electronjs.org/docs/latest/tutorial/automated-testing)
 
 
