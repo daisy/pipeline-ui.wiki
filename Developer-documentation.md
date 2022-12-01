@@ -29,9 +29,27 @@ APPLE_ID_TEAM=********
   * `yarn dist --mac`
   * This creates a `dmg` file, signs the code, and notarizes the app.
 
-## Windows
+### Windows
 
-TBD
+As this project relies on electron-builder, it should be possible for anyone wanting to sign the executable to follow the [electorn-builder documentation regarding code signing](https://www.electron.build/code-signing.html).
+
+Note that this process has not been investigated yet by the development team, as a separate signing process is currently used after of the project release build process.
+
+#### Building a release
+
+To build the windows version of the application, you will need a copy of the DAISY Pipeline 2 build with 
+* webservice capabilites enableb 
+* embedded windows-compatible java runtime environment.
+
+Please check the [pipeline assembly](https://github.com/daisy/pipeline-assembly) to build this copy.
+
+Put the DAISY pipeline 2 folder (the `daisy-pipeline` folder of your copy) in the `src/resources` directory, then build the release version of the application with the following command line : `yarn dist --win`.
+
+The command should produce:
+* An installer executable (ending by `Setup <version>.exe`)
+* A portable version of the app as an executable,
+* A zipped version of the application,
+* An `win-unpacked` folder with the release version of the application folder.
 
 # Structure & concepts
 
