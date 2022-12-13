@@ -61,3 +61,12 @@ There is one main window, consisting of a tabbed job management interface, and o
 
 The Pipeline engine is instructed to use an APPDATA directory for its data directory, and then the job results are copied by the Pipeline UI to a directory that the user sets in Settings.
 
+# Other notes
+
+## About file inputs
+
+We can't use HTML `<input type="file" ...>` because even with the folder option enabled by `"webkitdirectory"`, it won't let users select an empty folder.
+
+We also can't repurpose `<input type="file" ...>` as a control to trigger electron's native file picker because you can't set the value on the input field programmatically, which would be required.
+
+So we have a custom control called "FileOrFolder" which consists of a button to bring up a file/folder picker dialog, and a text field to optionally use to type in the path. 
