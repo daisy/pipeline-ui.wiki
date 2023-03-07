@@ -7,9 +7,6 @@
 ## Steps to run the code
 
 * Check out this repository
-* Copy the Pipeline
-  * Get a build of the DAISY Pipeline, with the web service enabled
-  * Copy the DAISY Pipeline build into `src/resources` as `daisy-pipeline` so you have `src/resources/daisy-pipeline/bin`, `src/resources/daisy-pipeline/cli`, etc. 
 * Run `yarn` to install dependencies
 * Run `yarn dev` to run the app in development mode
 
