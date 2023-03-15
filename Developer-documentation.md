@@ -28,7 +28,7 @@ APPLE_ID_TEAM=********
 
 ### Windows
 
-As this project relies on electron-builder, it should be possible for anyone wanting to sign the executable to follow the [electorn-builder documentation regarding code signing](https://www.electron.build/code-signing.html).
+As this project relies on electron-builder, it should be possible for anyone wanting to sign the executable to follow the [electron-builder documentation regarding code signing](https://www.electron.build/code-signing.html).
 
 Note that this process has not been investigated yet by the development team, as a separate signing process is currently used after the project release build process.
 
