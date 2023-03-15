@@ -32,23 +32,9 @@ As this project relies on electron-builder, it should be possible for anyone wan
 
 Note that this process has not been investigated yet by the development team, as a separate signing process is currently used after the project release build process.
 
-#### Building a release
-
-To build the windows version of the application, you will need a copy of the DAISY Pipeline 2 with 
-* webservice capabilites enabled 
-* embedded windows-compatible java runtime environment.
-
-Please check the [pipeline assembly](https://github.com/daisy/pipeline-assembly) to build this copy.
-
-Put the DAISY pipeline 2 folder (the `daisy-pipeline` folder of your copy) in the `src/resources` directory, then build the release version of the application with the following command line : `yarn dist --win`.
-
-The command should produce:
-* An installer executable (ending by `Setup <version>.exe`)
-* A portable version of the app provided as an executable,
-* A zipped version of the application,
-* An `win-unpacked` folder with the release version of the application.
-
 # Structure & concepts
+
+There is a link in this repository to the Pipeline assembly subrepo, referencing the version of the Pipeline engine that is used in this app. Theoretically, it should get built along with everything else, but if you are having issues, try to build the engine by itself, e.g. first run `make src/resources/daisy-pipeline` from the project root, before running `yarn dev`. 
 
 This project was created from [this electron template](https://github.com/daltonmenezes/electron-app).
 
