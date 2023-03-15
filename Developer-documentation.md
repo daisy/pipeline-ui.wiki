@@ -28,6 +28,15 @@ APPLE_ID_TEAM=********
 
 ### Windows
 
+Build the release version of the application with the following command line: `yarn dist --win`.
+
+The command should produce:
+
+* An installer executable (ending by Setup <version>.exe)
+* A portable version of the app provided as an executable,
+* A zipped version of the application,
+* An win-unpacked folder with the release version of the application.
+
 As this project relies on electron-builder, it should be possible for anyone wanting to sign the executable to follow the [electron-builder documentation regarding code signing](https://www.electron.build/code-signing.html).
 
 Note that this process has not been investigated yet by the development team, as a separate signing process is currently used after the project release build process.
