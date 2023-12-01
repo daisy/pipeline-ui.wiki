@@ -15,7 +15,7 @@ A copy of the files that you are trying to convert can be helpful if you are abl
 
 ## About info
 
-Open the "About" dialog and press the button "Copy information to clipboard" <img width="44" alt="Screenshot 2023-12-01 at 10 48 47" src="https://github.com/daisy/pipeline-ui/assets/734730/8dd5a8b1-ff9f-4729-a6b7-30502ff08ee1">
+Open the "About" dialog and press the button "Copy information to clipboard" <img width="22" alt="Screenshot 2023-12-01 at 10 48 47" src="https://github.com/daisy/pipeline-ui/assets/734730/8dd5a8b1-ff9f-4729-a6b7-30502ff08ee1">
 
 Then paste the information in your message.        
 
