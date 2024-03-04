@@ -68,3 +68,14 @@ So we have a custom control called "FileOrFolder" which consists of a button to 
 ## About tooling
 
 This project uses React and Redux. The data store is maintained on the backend and synchronized on the front end.
+
+## Updating the Pipeline engine
+
+From time to time, the `engine` submodule is updated, usually via PR. These commands are useful for pulling the latest changes and building the new engine:
+
+```
+git submodule update
+```
+```
+yarn pipeline:refresh
+```
