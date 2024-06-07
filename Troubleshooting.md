@@ -25,10 +25,13 @@ To help us quickly pinpoint an issue, first delete all the old log files from th
 
 ### Windows
 
-All the files in these two folders:
+All the log files in these two folders:
 
 * `C:\Users\<username>\AppData\Roaming\pipeline-ui\pipeline-logs\`
 * `C:\Users\<username>\AppData\Roaming\pipeline-ui\logs`
+
+And your settings file too (edit it to remove any sensitive info e.g. API keys):
+* `C:\Users\<username>\AppData\Roaming\pipeline-ui\settings.json`
 
 ### macOS
 
@@ -36,6 +39,9 @@ All the files in these two folders:
 
 * `/Users/<username>/Library/Application Support/pipeline-ui/pipeline-logs`
 * `/Users/<username>/Library/Logs/pipeline-ui`
+
+And your settings file too (edit it to remove any sensitive info e.g. API keys):
+* `/Users/<username>/Library/Application Support/pipeline-ui/settings.json`
 
 Where `<username>` is the username of the logged-in user on your computer.
 
