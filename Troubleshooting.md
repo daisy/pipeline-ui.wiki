@@ -23,25 +23,52 @@ Then paste the information in your message.
 ## Logs
 To help us quickly pinpoint an issue, first delete all the old log files from the folders below. Then run the Pipeline, make the problem happen, and exit the Pipeline. And then send us the newly-created log files from the same folders.
 
-### Windows
+Newer beta releases have enhanced logging by default. If you are not running a beta release, you can enable enhanced logging by going into your [settings file](#settings-file) and changing the value of logLevel:
 
-All the log files in these two folders:
+```
+"logLevel": "debug"
+```
+
+This would provide a more detailed set of log files.
+
+
+### Pipeline app v1.11 and newer
+
+_Includes 1.11-beta-4 and after._
+
+#### Windows
+
+* `C:\Users\<username>\AppData\Roaming\pipeline-ui\engine-logs\`
+* `C:\Users\<username>\AppData\Roaming\pipeline-ui\app-logs`
+
+#### MacOS
+
+* '/Users/<username>/Library/Logs/DAISY Pipeline/engine-logs'
+* '/Users/<username>/Library/Logs/DAISY Pipeline/app-logs'
+
+### Pipeline app older than 1.11
+
+_Includes 1.11-beta-3 and earlier._
+
+#### Windows
 
 * `C:\Users\<username>\AppData\Roaming\pipeline-ui\pipeline-logs\`
 * `C:\Users\<username>\AppData\Roaming\pipeline-ui\logs`
 
-And your settings file too (edit it to remove any sensitive info e.g. API keys):
-* `C:\Users\<username>\AppData\Roaming\pipeline-ui\settings.json`
 
-### macOS
-
-All the files in these two folders:
+#### macOS
 
 * `/Users/<username>/Library/Application Support/pipeline-ui/pipeline-logs`
 * `/Users/<username>/Library/Logs/pipeline-ui`
 
-And your settings file too (edit it to remove any sensitive info e.g. API keys):
-* `/Users/<username>/Library/Application Support/pipeline-ui/settings.json`
 
-Where `<username>` is the username of the logged-in user on your computer.
+## Settings file
+
+_Before sending us your settings file, please redact any sensitive info e.g. API keys._
+
+### Windows
+`C:\Users\<username>\AppData\Roaming\pipeline-ui\settings.json`
+
+### Mac
+`/Users/<username>/Library/Application Support/pipeline-ui/settings.json`
 
