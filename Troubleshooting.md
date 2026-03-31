@@ -43,8 +43,8 @@ _Includes 1.11-beta-4 and after._
 
 #### MacOS
 
-* '/Users/<username>/Library/Logs/DAISY Pipeline/engine-logs'
-* '/Users/<username>/Library/Logs/DAISY Pipeline/app-logs'
+* `/Users/<username>/Library/Logs/DAISY Pipeline/engine-logs`
+* `/Users/<username>/Library/Logs/DAISY Pipeline/app-logs`
 
 ### Pipeline app older than 1.11
 
