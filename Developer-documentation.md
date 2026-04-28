@@ -50,9 +50,9 @@ Build the release version of the application with the following command line: `y
 
 At the moment, manual intervention is required to sign Windows releases.
 
-# Other notes
+## Other notes
 
-## Working with the engine
+### Working with the engine
 
 The Pipeline engine is a separate project. It's in the Pipeline App project as a submodule. It gets built and included in the Pipeline App.
 
@@ -89,10 +89,20 @@ To incorporate the new engine into the Pipeline App
 yarn pipeline:refresh
 ```
 
-Confirm the engine version in the Pipeline App's "About" dialog, which will show the engine version and commit hash (for snapshots only, I believe).
+Confirm the engine version in the Pipeline App's "About" dialog, which will show the engine version and, for snapshots, the commit hash.
 
 ## Special build options
 `LOG_LEVEL`: Set the log level (error | warn | info | verbose | debug | silly
 ). Default to **info** for releases and **debug** for betas. Default to **silly** for dev.
 
 `ENABLE_MISTRAL`: Enable the Mistral OCR settings (true | false). Defaults to **false** for releases and betas, and **true** for dev. Can override on the command line e.g. `ENABLE_MISTRAL=false yarn dev`.
+
+## All package scripts
+
+* `build`: build the code, don't execute
+* `dev`: start the app in development mode
+* `pipeline:install`: build the Pipeline engine and copy over if `src/resources/daisy-pipeline` does not exist
+* `pipeline:refresh`: build the Pipeline engine and copy over regardless of whether `src/resources/daisy-pipeline` exists
+* `dist-debug:mac` and `dist-debug:win`: build installer package with log level set to `debug`
+* `dist-signed:mac` and `dist-signed:win`: build installer package with signed code and log level set to `info`
+* `release`": build installer package (as above) and publish to github
