@@ -97,6 +97,8 @@ Confirm the engine version in the Pipeline App's "About" dialog, which will show
 
 `ENABLE_MISTRAL`: Enable the Mistral OCR settings (true | false). Defaults to **false** for releases and betas, and **true** for dev. Can override on the command line e.g. `ENABLE_MISTRAL=false yarn dev`.
 
+`DEV_BUILD`: Enable flagging this as a development build (true | false). The version in the app's About dialog will then show the commit hash and branch (e.g. `App version: 1.12.0-develop-engine-snapshot-6e4e0a3`). Defaults to **false**. Set to **true** by the package scripts `dev` , `dist-debug:mac`, and `dist-debug:win`.
+
 ## All package scripts
 
 * `build`: build the code, don't execute
